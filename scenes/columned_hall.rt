@@ -1,0 +1,12 @@
+# Columned Hall Scene - Classical Architecture with Red Sphere
+# A grand hall with white/grey columns and a central red sphere
+
+# Ambient lighting - soft overall illumination
+A 0.3 255,255,255
+
+# Main light source - positioned above and behind camera
+L -10.0,15.0,5.0 0.8 255,255,255
+
+# Camera positioned to view the hall from an angle - moved back further
+C 2.0,8.0,5.0 0.7,0,0.7 70
+cy -12.0,0.0,8.0 0.0,1.0,0.0 3.0 15.0 180,180,180

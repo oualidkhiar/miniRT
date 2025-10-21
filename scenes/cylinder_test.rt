@@ -1,0 +1,28 @@
+A 0.3 220,220,220
+
+# Camera positioned outside the room looking in
+C 0,2.5,8 0,0,-1 70
+
+# Light source inside the room - soft yellow
+L 1,4,2 1.0 255,255,180
+
+# Floor - soft pink horizontal plane
+pl 0,0,0 0,1,0 255,200,220
+
+# Ceiling - soft pink horizontal plane  
+pl 0,5,0 0,-1,0 255,200,220
+
+# Back wall - soft pink vertical plane
+pl 0,0,-4 0,0,1 255,200,220
+
+# Left wall - soft pink vertical plane
+pl -3,0,0 1,0,0 255,200,220
+
+# Right wall - soft pink vertical plane
+pl 3,0,0 -1,0,0 255,200,220
+
+# Sphere floating in the room center - pastel yellow
+sp -1.5,2.2,1 1.0 252,5,5
+
+# Cylinder standing next to the sphere - pastel yellow
+cy 1.2,0,1 0,1,0 0.5 2.5 5,255,28
